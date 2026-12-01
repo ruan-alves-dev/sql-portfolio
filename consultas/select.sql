@@ -6,5 +6,6 @@ FROM produtos;
 SELECT id, name, stock
 FROM products ORDER BY stock ASC, id ASC  LIMIT 3;
 
--- SELECT id_produto, nome, preco * estoque AS inventory_value 
+--
+SELECT id_produto, nome, preco * estoque AS inventory_value 
 FROM produtos ORDER BY id_produto;
