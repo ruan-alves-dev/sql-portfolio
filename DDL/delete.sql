@@ -1,0 +1,3 @@
+-- DELETE
+DELETE FROM produtos
+WHERE id = 105;
