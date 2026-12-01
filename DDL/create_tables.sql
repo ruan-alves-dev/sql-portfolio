@@ -22,15 +22,3 @@ CREATE TABLE vendas (
     data_venda DATE NOT NULL,
     FOREIGN KEY (id_produto) REFERENCES produtos(id_produto)
 );
-
--- UPDATE 
-UPDATE produtos
-SET email = 'Macarrão'
-WHERE id = 101;
-
--- DELETE
-DELETE FROM produtos
-WHERE id = 105;
-
-
-
